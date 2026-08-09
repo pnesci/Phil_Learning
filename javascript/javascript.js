@@ -17,7 +17,7 @@ const resultsDiv = document.getElementById('results');
           return;
         }
         
-        const apiKey = '41cd57ab300b4a13bd94ca7e6e74a673';
+        const apiKey = '7d6d9f03f61d4e8388399772362f01d8';
         const apiUrl = `https://api.spoonacular.com/recipes/complexSearch?query=${encodeURIComponent(query)}&number=4&addRecipeNutrition=true&addRecipeInformation=true&apiKey=${apiKey}`;
 
         resultsDiv.innerHTML = 'Searching for recipes...';
@@ -65,7 +65,7 @@ const resultsDiv = document.getElementById('results');
             <p class="amount"><strong class="nutrient">Fat:</strong> ${fat}</p>
             <p class="amount"><strong class="nutrient">Sodium:</strong> ${sodium}</p>
             <p class="amount"><strong class="nutrient">Sugar:</strong> ${sugar}</p>
-            <a href="${sourceUrl}" target="_blank">Open Recipe</a>
+            <a href="${sourceUrl}" target="_blank" class="source">Open Recipe</a>
           `;
               resultsDiv.appendChild(recipeDiv);
             });
