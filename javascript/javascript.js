@@ -17,7 +17,7 @@ const resultsDiv = document.getElementById('results');
           return;
         }
         
-        const apiKey = '7d6d9f03f61d4e8388399772362f01d8';
+        const apiKey = '5e1874ff979c4d2b8483e8db90d9aeaf';
         const apiUrl = `https://api.spoonacular.com/recipes/complexSearch?query=${encodeURIComponent(query)}&number=4&addRecipeNutrition=true&addRecipeInformation=true&apiKey=${apiKey}`;
 
         resultsDiv.innerHTML = 'Searching for recipes...';
@@ -34,7 +34,7 @@ const resultsDiv = document.getElementById('results');
           .then(data => {
             resultsDiv.innerHTML = '';
             if (!data.results || data.results.length === 0) {
-              resultsDiv.innerHTML = 'Oops! Please try again :)'
+              resultsDiv.innerHTML = 'Please try again tomorrow'
               resultsDiv.style.color = '#ff0000';
               return;
             }

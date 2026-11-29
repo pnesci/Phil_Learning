@@ -169,11 +169,13 @@ h2 {
 
 /* Recipe results from Spoonacular. Uses https://spoonacular.com/food-api/docs#Get-Recipe-Information */
 /* The daily quota is 50 points. See https://spoonacular.com/food-api/pricing */
-.results {
+#results {
     display: flex;
     justify-content: center; /* Centers horizontally */
     align-items: center;
     padding-top: 10px;
+    min-width: 0;
+    height: 100%
 }
 
 /* Recipe name */
@@ -225,7 +227,6 @@ h3 {
 body {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
 }
 
 footer {
