@@ -12,24 +12,29 @@ header {
 figure {
     animation: fadeIn 1.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
     align-self: left;
+    height: 100px;
+    width: 100px
 }
 
 /* Sidebar */
 aside {
-    border: 5px solid #a53b3b;
+    border: 2px solid #a53b3b;
     border-radius: 10px;
-    padding: 5px;
-    margin: 15px;
+    padding: 10px;
+    height: 100px;
+}
+
+#sidebarText {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #155F07;
 }
 
 /* Health Canada button */
 #HealthCanada {
-    font-family: "Montserrat", sans-serif;
-    font-size: 30px;
-    font-weight: bold;
-    color: #ffffff;
     background-color: #590ea4;
-    width: 500px;
+    width: 200px;
     border-radius: 70px;
     margin-left: 70px;
 }
@@ -37,7 +42,7 @@ aside {
 /* Health Canada link */
 #HealthCanada a {
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
+    font-size: 14px;
     font-weight: bold;
     color: #ffffff;
     text-decoration: none;
@@ -60,7 +65,7 @@ aside {
 /* Recipe and Spoonacular hyperlinks */
 #hyperlink {
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
+    font-size: 15px;
     font-weight: bold;
     color: #0e2ca4;
 }
@@ -87,25 +92,29 @@ aside {
 }
 
 /* Title */
-h1 {
+#title {
     font-family: "Montserrat", sans-serif;
-    font-size: 36px;
+    font-size: 24px;
     font-weight: bold;
     color: #155F07;
     display: flex;
     justify-content: space-evenly;
     align-items: center;  
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
 /* Subtitle */
-h2 {
+#subtitle {
     font-family: "Montserrat", sans-serif;
-    font-size: 28px;
+    font-size: 20px;
     font-weight: 300;
     color: #590ea4;
     display: flex;
     justify-content: space-evenly;
     align-items: center;  
+    margin-top: 0;
+    margin-bottom: 0;
 }
 
 /* Search bar container */
@@ -170,26 +179,27 @@ h2 {
 /* Recipe results from Spoonacular. Uses https://spoonacular.com/food-api/docs#Get-Recipe-Information */
 /* The daily quota is 50 points. See https://spoonacular.com/food-api/pricing */
 #results {
+    flex: 1;
     display: flex;
     justify-content: center; /* Centers horizontally */
     align-items: center;
-    padding-top: 10px;
-    min-width: 0;
-    height: 100%
+    gap: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
-
 /* Recipe name */
-h3 {
+#recipe-name {
     font-family: "Montserrat", sans-serif;
-    font-size: 40px;
-    font-weight: 700;
-    color: #590ea4;
-    margin: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #155F07;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 /* Recipe image */
 #recipe-image {
-    max-width: 300px;
+    max-width: 100px;
     max-height: 300px;
     margin-left: 20px;
     margin-right: 20px;
@@ -203,13 +213,14 @@ h3 {
 /* Recipe nutrients */
 .nutrient {
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
-    font-weight: 500;
+    font-size: 20px;
+    font-weight: bold;
     font-style: italic;
     color: #0e2ca4;
+    row-gap: 0;
 }
 
-/* Recipe nutreints animation on hover */
+/* Recipe nutrients animation on hover */
 .nutrient:hover {
     text-decoration: underline;
     text-decoration-color: #000000;
@@ -217,10 +228,21 @@ h3 {
 }
 
 /* Recipe nutrient amounts */
-#amount {
+.amount {
     font-family: "Montserrat", sans-serif;
     font-size: 20px;
     font-weight: 300;
+    color: #000000;
+    row-gap: 0px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Recipe nutrient amounts */
+#source {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
     color: #000000;
 }
 
@@ -235,7 +257,11 @@ footer {
     flex-direction: column;
     margin-top: auto;
     font-family: "Montserrat", sans-serif;
-    font-size: 30px;
+    font-size: 15px;
     font-weight: 500;
     font-style: italic;
+}
+
+footer a {
+    font-size: 15x;
 }

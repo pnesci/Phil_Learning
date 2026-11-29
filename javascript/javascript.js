@@ -59,13 +59,13 @@ const resultsDiv = document.getElementById('results');
               const recipeDiv = document.createElement('div');
               recipeDiv.className = 'recipe';
               recipeDiv.innerHTML = `
-            <h3>${title}</h3>
+            <p id="recipe-name">${title}</p>
             <img id="recipe-image" src="${image}" alt="${title}">
             <p class="amount"><strong class="nutrient">Calories:</strong> ${calories}</p>
             <p class="amount"><strong class="nutrient">Fat:</strong> ${fat}</p>
             <p class="amount"><strong class="nutrient">Sodium:</strong> ${sodium}</p>
             <p class="amount"><strong class="nutrient">Sugar:</strong> ${sugar}</p>
-            <a href="${sourceUrl}" target="_blank" class="source">Open Recipe</a>
+            <a href="${sourceUrl}" target="_blank" id="source">Open Recipe</a>
           `;
               resultsDiv.appendChild(recipeDiv);
             });
